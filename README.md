@@ -1,7 +1,7 @@
 # grab-and-glow
 
 ## About
-**Grab & Glow** is 
+**Grab & Glow** is an interactive installation that connects a physical firefly jar with a digital firefly swarm. Using an HC-SR04 ultrasonic distance sensor and an ESP32 TTGO T-Display, users can catch glowing fireflies one at a time and release them back into the digital environment. Processing handles the firefly animations, while serial communication synchronizes their movement between the jar and computer screen.
 
 **[Blog Post](https://victoria3452.github.io/grab-and-glow.html)**
 
