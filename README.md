@@ -69,7 +69,7 @@
 3) **Wire the hardware.** Connect the ESP32 and HC-SR04 with wires. GND to GND. 25 to Trig. 26 to Echo. 3V to VCC. 
 
 <p>
-  <img src="media/chasing_fireflies_fritzing1.png" alt="fritzing diagram" width="300">
+  <img src="media/grab-and-glow-fritzing.png" alt="fritzing diagram" width="300">
 </p>
 
 3) **Upload the sketch to ESP32 in Arduino IDE.** 
