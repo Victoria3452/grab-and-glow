@@ -72,5 +72,6 @@
 </p>
 
 3) **Upload the sketch to ESP32 in Arduino IDE.** 
-4) **step 3** 
-5) **Catch & Release** Use the L button to switch to Catch Mode and R button for Release Mode. In catch mode, open and close the lid to catch fireflies. In release mode, move your hand over the distance sensor to affect the firefly animations.
+4) **Put the HC-SR04 and ESP32 inside the jar** 
+5) **Run the Processing Script**
+6) **Catch & Release** Use the L button to switch to Catch Mode and R button for Release Mode. In catch mode, open and close the lid to catch fireflies. In release mode, after opening the lid, move your hand over the distance sensor to affect the firefly animations.
