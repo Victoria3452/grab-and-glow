@@ -11,13 +11,13 @@
 <table>
   <tr>
     <td align="center">
-      <img src="media/gameplay_joystick.gif"
-           alt="Joystick-controlled gameplay"
+      <img src="media/Catch and release.gif"
+           alt="Catch and Release"
            width="200">
     </td>
     <td align="center">
-      <img src="media/homescreen.gif"
-           alt="Game home screen"
+      <img src="media/Release mode.gif"
+           alt="Release Mode"
            width="400">
     </td>
   </tr>
