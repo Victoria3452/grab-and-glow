@@ -65,7 +65,7 @@
 
 ### Running the Project
 1) **Print and Assemble the STL files** Optionally paint pieces
-2) **Laser cut a 26cm x 17cm piece of frosted acrylic** Hot glue to cover the ESP32 opening in the jar.
+2) **Optionally Laser cut a 26cm x 17cm piece of frosted acrylic** Hot glue to cover the ESP32 opening in the jar.
 3) **Wire the hardware** Connect the ESP32 and HC-SR04 with wires. GND to GND. 25 to Trig. 26 to Echo. 3V to VCC. 
 
 <p>
