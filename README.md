@@ -66,13 +66,13 @@
 ### Running the Project
 1) **Print and Assemble the STL files** Optionally paint pieces
 2) **Laser cut a 26cm x 17cm piece of frosted acrylic** Hot glue to cover the ESP32 opening in the jar.
-3) **Wire the hardware.** Connect the ESP32 and HC-SR04 with wires. GND to GND. 25 to Trig. 26 to Echo. 3V to VCC. 
+3) **Wire the hardware** Connect the ESP32 and HC-SR04 with wires. GND to GND. 25 to Trig. 26 to Echo. 3V to VCC. 
 
 <p>
   <img src="media/grab-and-glow-fritzing.png" alt="fritzing diagram" width="300">
 </p>
 
-3) **Upload the sketch to ESP32 in Arduino IDE.** 
+3) **Upload the sketch to ESP32 in Arduino IDE** 
 4) **Put the HC-SR04 and ESP32 inside the jar** Disconnect the USB-C cable before and after for easier placement.
 5) **Run the Processing Script**
 6) **Catch & Release** Use the L button to switch to Catch Mode and R button for Release Mode. In catch mode, open and close the lid to catch fireflies. In release mode, after opening the lid, move your hand over the distance sensor to affect the firefly animations.
