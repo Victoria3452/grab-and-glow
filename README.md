@@ -35,7 +35,7 @@
   </tr>
 </table>
 
-[Video of full experience](tbd)
+[Video of full experience](https://youtu.be/7Q6mxw2_M1M?is=uWi4Zxbbbr0DpouR)
 
 ## Design Goals
 - Create intuitive physical interactions for catching and releasing fireflies
