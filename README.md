@@ -23,13 +23,13 @@
   </tr>
   <tr>
     <td align="center">
-      <img src="media/gameplay.gif"
-           alt="Chasing Fireflies gameplay"
+       <img src="media/jar-closeup.gif"
+           alt="Jar Closeup"
            width="400">
     </td>
     <td align="center">
-      <img src="media/release_and_score.gif"
-           alt="Firefly release animation"
+      <img src="media/firefly-animation.gif"
+           alt="Firefly animation"
            width="400">
     </td>
   </tr>
