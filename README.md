@@ -13,7 +13,7 @@
     <td align="center">
       <img src="media/Catch and release.gif"
            alt="Catch and Release"
-           width="200">
+           width="400">
     </td>
     <td align="center">
       <img src="media/Release mode.gif"
